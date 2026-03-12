@@ -1,6 +1,6 @@
 const ProductCard = ({ product, buttonBg = "bg-accent" }) => {
   return (
-    <article className="overflow-hidden rounded-2xl bg-dark-card shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
+    <article className="overflow-hidden rounded-2xl bg-dark-card shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 " style={product.isNew ? { border: '2px solid #22c55e' } : {}}>
       <div className="relative">
         <img
           src={product.image}
